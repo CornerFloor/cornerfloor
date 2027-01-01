@@ -37,10 +37,14 @@ Open the `.dmg` that matches your Mac — `x64` for Intel, `arm64` for Apple sil
 
 The macOS build isn't notarized yet, so the first launch needs one step:
 
-1. Open **Applications**, right-click **Cornerfloor**, choose **Open**.
-2. In the dialog, choose **Open** again.
+1. Open **Cornerfloor** once; macOS refuses it.
+2. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
 
-You only have to do this once.
+You only have to do this once for each version you download.
+
+### Linux
+
+On Ubuntu or Debian: `sudo apt install ./Cornerfloor-<version>-amd64.deb`. Elsewhere: make the AppImage runnable with `chmod +x Cornerfloor-<version>-x86_64.AppImage` and start it. If it does not start, install FUSE (`fuse3`). Have a keyring, as GNOME and KDE desktops do; without one Cornerfloor cannot lock its signing key or keep you signed in to GitHub. Dictation is for Windows only.
 
 ## 3. First launch
 
@@ -49,7 +53,8 @@ where your projects live. See [Your first office](first-run.md) for what each st
 
 ## System requirements
 
-- **Windows** 10 or 11, 64-bit, **or macOS** 12 or newer (Intel or Apple silicon).
+- **Windows** 10 or 11, 64-bit, **macOS** 12 or newer (Intel or Apple silicon), or a
+  64-bit Intel/AMD Linux desktop.
 - An agent CLI (Claude Code, Codex, Antigravity or OpenCode) installed and signed in.
 - Everything Cornerfloor stores stays in one folder on your computer.
 

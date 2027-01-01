@@ -57,9 +57,12 @@ Grab the latest installer from the [**Releases page**](https://github.com/Corner
 | **Windows** (64-bit) | `Cornerfloor-Setup-<version>.exe` | One-click installer. |
 | **macOS** (Intel) | `Cornerfloor-<version>-x64.dmg` | Open, drag to Applications. |
 | **macOS** (Apple silicon) | `Cornerfloor-<version>-arm64.dmg` | Open, drag to Applications. |
+| **Linux** (64-bit Intel/AMD) | `Cornerfloor-<version>-x86_64.AppImage` | `chmod +x` it, then start it. Needs FUSE, which most desktops have. |
+| **Ubuntu, Debian** (64-bit Intel/AMD) | `Cornerfloor-<version>-amd64.deb` | `sudo apt install ./Cornerfloor-<version>-amd64.deb` |
 
-The macOS builds are not yet notarized, so the first launch needs one extra step — see
-[Getting started](docs/getting-started.md).
+After that, new versions come by themselves, with no account and no sign-in. On macOS the app downloads the update and you open it. [More about updates](docs/updates.md).
+
+The installers are not code-signed yet, so Windows and macOS show a warning on the first start. See [Getting started](docs/getting-started.md). **Have 1.0.12 or older?** Download the new installer once by hand; your offices and settings stay.
 
 ## Before you install
 
@@ -84,8 +87,7 @@ Changes in each version are in the [**changelog**](CHANGELOG.md).
 
 ## Status
 
-Cornerfloor is in active development. Windows is the most tested platform; macOS works but updates are
-a manual download for now.
+Cornerfloor is in active development. Windows is the most tested platform. macOS and Linux builds have not yet been tried on a real Mac or a real Linux desktop. On macOS you finish each update by hand for now.
 
 <sub>The pictures show demo offices with made-up desks. Cornerfloor is an independent project and is not
 affiliated with Anthropic, OpenAI, Google or OpenCode. © 2026 Cornerfloor. All rights reserved.</sub>

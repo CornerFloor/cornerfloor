@@ -5,7 +5,41 @@ Notable changes in each public release. Newest first.
 Each entry on the [Releases page](https://github.com/CornerFloor/cornerfloor/releases) has the
 installer to download.
 
-## First public release
+## 1.0.14
+
+New since 1.0.10, the last public version.
+
+**More places**
+- **Linux**, as a `.deb` and an AppImage.
+- **Phone messages** through Telegram, Slack or Discord: desks' questions and errors reach you, and you can answer.
+- **A page for your phone's browser**, on your home network, that shows your desks and the board. Off until you switch it on; each device is paired with a code, and answering is a separate switch.
+- **Hindi.** Machine-written and not yet checked by a Hindi reader, so it is only used if you choose it.
+
+**More ways to work**
+- **More coding tools as desks**, with 14 ready-made choices, or add your own.
+- **Rules that start work:** new issues, failed builds and other events can become a proposal on the board.
+- **Another desk can check finished work** against criteria you agreed, and two or three desks can try the same task so you pick the best.
+- **At a usage limit,** a desk can hand its work to another desk or change engine.
+- **Morning brief, replay of the last hours, and reports** with CSV.
+- **Memory:** desks can keep notes for each other, and you can read, edit and delete them. Off until you switch it on.
+- **A list of tools** to give to desks, with keys kept by the app.
+- **GitLab, Bitbucket, Gitea, Forgejo and Azure DevOps** beside GitHub.
+- **Desks on another computer (Linux or Mac) over SSH**, for some of the added coding tools. Not for Claude Code or Codex yet.
+
+**Daily use**
+- See a web page from a server on your computer beside the desk and pick a part of it to talk about.
+- Edit a text file, see a document before and after, and find text in a desk's terminal.
+- Put a picture of a window into a message, open a desk in its own window, and hide names and money while presenting.
+- Due dates and projects on the board, and a clean-up for worktrees that are merged.
+- Desks cut off by a restart keep their waiting messages, and wait for you to press Carry on.
+
+**Fixed**
+- Messages are no longer typed into a menu or a permission question.
+- If a desk ends before it took a message, Cornerfloor tells you and you choose whether to send it again.
+- Halt holds for the whole turn, and a click on Halt always counts.
+- Removing a worktree no longer empties folders it only links to.
+
+## 1.0.10: first public release
 
 The first build available here. What Cornerfloor does today:
 

@@ -21,8 +21,8 @@ prefer, check the file's checksum against the one on the release first.
 
 ## macOS says the app "cannot be opened" or "is damaged"
 
-The macOS build isn't notarized yet. Right-click **Cornerfloor** in Applications and choose **Open**,
-then **Open** again in the dialog. You only need to do this once. If macOS still refuses, make sure you
+The macOS build isn't notarized yet. Try to open it once, then go to **System Settings → Privacy &
+Security**, scroll down and choose **Open Anyway**. If macOS still refuses, make sure you
 downloaded the build that matches your Mac (`arm64` for Apple silicon, `x64` for Intel).
 
 ## Dictation doesn't work

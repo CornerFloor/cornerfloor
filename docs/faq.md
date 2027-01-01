@@ -25,13 +25,10 @@ Whatever your agent CLI costs you. Each desk is a real session of that tool and 
 API usage.
 
 **Which platforms?**
-Windows (64-bit) is the most tested. macOS (Intel and Apple silicon) works, with a manual download to
-update for now. There's no Linux build yet.
+Windows (64-bit) is the most tested. There are builds for macOS (Intel and Apple silicon) and for 64-bit Intel/AMD Linux (AppImage and `.deb`), not yet tried on a real Mac or Linux desktop. On macOS you finish each update by hand for now.
 
 **How do I update?**
-Download the latest installer from the
-[Releases page](https://github.com/CornerFloor/cornerfloor/releases/latest) and run it. Your offices,
-desks and settings are kept.
+You don't have to: Cornerfloor downloads new versions by itself, with no sign-in. On Windows and Linux you restart or press a button; on macOS you open the download and drag the app over the old one. From 1.0.12 or older, download the [newest installer](https://github.com/CornerFloor/cornerfloor/releases/latest) once by hand. Your offices, desks and settings are kept.
 
 **Is the source open?**
 No, the source is private. This repository holds the downloads and documentation.
