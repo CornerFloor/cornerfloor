@@ -5,6 +5,13 @@ Notable changes in each public release. Newest first.
 Each entry on the [Releases page](https://github.com/CornerFloor/cornerfloor/releases) has the
 installer to download.
 
+## 1.0.15
+
+**Fixed**
+- Picking an answer in Messages works when the question is taller or wider than the desk's terminal. Before, it was refused.
+- Text typed in a terminal and then deleted no longer blocks answering from Messages.
+- When an answer cannot be sent, the message says what to do.
+
 ## 1.0.14
 
 New since 1.0.10, the last public version.
